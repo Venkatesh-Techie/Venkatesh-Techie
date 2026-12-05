@@ -24,6 +24,7 @@ Looking for entry-level IT opportunities where I can apply my knowledge, work on
 
 ### 📫 Connect With Me
 - **LinkedIn:** https://www.linkedin.com/in/venkatesh22-/
+- **Portfolio Website:** https://venkatesh-techie.github.io/
 - **Email:** Venkygollaplley4@gmail.com
 - **Location:** Hyderabad, India
 
